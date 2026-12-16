@@ -68,6 +68,43 @@
 
 /*layout for interactive box (results, content)*/
 .interactive-box{
-	grid-column-start:1; grid-column-end: 4;
+	grid-column-start:2; grid-column-end: 3;
+
+	border:solid red;
+	padding: 0em 2em;
 }
+
+
+/*layout for content interactions, thumbnails*/
+@media (min-width: 769px) {
+	#filter-bttns{
+		display: flex;
+		padding-bottom: 1em;
+		justify-content: space-evenly;
+	}
+}	
+
+.filter-bttns{
+	flex-direction: column;	
+	padding-bottom: 1em;
+}
+
+.content-box{
+	border:solid blue;
+	display: grid;
+	grid-template-columns: 1fr;
+	margin: 1em 0em;
+}
+
+.abt-box{
+	border: dashed yellow;
+}
+
+.title-line{
+	display:flex;
+	flex-direction: row;
+	justify-content: flex-start;
+}
+
+
 

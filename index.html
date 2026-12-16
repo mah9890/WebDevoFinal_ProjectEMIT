@@ -7,6 +7,21 @@
 	</head>
 
 	<style>
+	/*responsive layout for mid-page nav buttons*/
+		.nav-bttn{
+			display: flex;
+			flex-direction: column;
+
+			border:solid red;	
+		}
+
+		@media(min-width:769px){
+			#content-push{ float:right;}
+			#research-push{	float:left;}
+			.nav-bttn{width: 49%;}
+		}
+
+
 
 	</style>
 
@@ -45,14 +60,15 @@
 			<p id="subtitle">What if changing how we create media could change policy?</p>
 		</div>
 
-		<div id="sect-2" class="media-box">
-			<div class= "nav-bttn">
-				<img>
-				<button id="explore-content-bttn">Explore Content</button>
+		<div id="sect-2" class="media-box" class="push-box">
+			<div id="content-push" class= "nav-bttn">
+				<img srcset="" alt="content img">
+				<button id="explore-content-bttn" class="explore-content-bttn">Explore Content</button>
 			</div>
-			<div class= "nav-bttn">
-				<img>
+			<div id ="research-push" class= "nav-bttn">
+				<img srcset="" alt="research img">
 				<button id="view-research-bttn">View the Research</button>
+
 			</div>
 		</div>
 

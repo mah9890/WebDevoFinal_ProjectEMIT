@@ -7,6 +7,93 @@
 	</head>
 
 	<style>
+	/*responsive layout for mid-page nav buttons*/
+		.nav-bttn{
+			display: flex;
+			flex-direction: column;
+
+			border:solid red;	
+		}
+
+		@media(min-width:769px){
+			#about-push{ float:left;}
+			#research-push{	float:right;}
+			.nav-bttn{width: 49%;}
+		}
+	
+
+
+	/*layout for content interactions, thumbnails*/
+	.filter-bttns{
+		flex-direction: column;	
+		padding-bottom: 1em;
+	}
+
+	.content-box{
+		display: flex;
+		flex-direction: column;
+
+		margin-bottom: 1em;
+		padding: 1em;
+	}
+
+	.abt-box{
+		
+		float: right;
+
+		display: flex;
+		flex-direction: column;
+
+		margin-top: 1em;
+		border: dashed yellow;
+	}
+
+		.title-line h4{ float: left;}
+
+		.title-line img{ float: right;}
+
+		.thumbnail{ width:40%;}
+	
+/*desktop display for content boxes*/
+	@media (min-width: 769px) {
+		#filter-bttns{
+			display: flex;
+			padding-bottom: 1em;
+			justify-content: space-evenly;
+		}
+
+		.content-box{
+			flex-direction: row;
+			justify-content: flex-start;
+		}
+		.thumbnail{
+			width:40%;
+		}
+		.abt-box{
+			width: 55%;
+			margin-top: 0em;
+		}
+	}	
+
+	/*coloring for content boxes by type*/
+	.podcast{
+		background-color: #ffd966;
+	}
+
+	.v-essay{
+		background-color: #47bfff;
+	}
+
+	.interview{
+		background-color: #7fe14c;
+	}
+
+	.reaction{
+		background-color: #ff5a91;
+	}
+
+
+
 	</style>
 
 	<body class="light-mode">
@@ -33,15 +120,15 @@
 			<div class="nav">get involved</div>
 		</div>
 
-		<div id="sect-vid" class="media-box">
-			<video></video>
-		</div>
-
 
 		<div id="sect-1" class="text-box">
 			<h1>Content</h1>
 			<h3>Explore original content from Project EMIT!</h3>
 			<p id="subtitle"> Investigate depictions of education issues through the decades, talk with experts about their influence, or see how everyday people respond with civic action of their own.</p>
+		</div>
+
+		<div id="sect-vid" class="media-box">
+			<video></video>
 		</div>
 
 		<div id="sect-2" class="interactive-box">
@@ -75,64 +162,110 @@
 			</div>
 
 			<div id="results-box">
-				<div class="content-box" class="HEI" class="podcast">
-					<img srcset="" alt="thumbnail">
+				<div class="content-box HEI podcast">
+					<div class="thumbnail">
+						<img srcset="" alt="thumbnail">
+					</div>
 
 					<div class="abt-box">
-						<div class= "title-line">
+						<div class="title-line">
 							<h4>TITLE 2</h4>
-							<img class="format-icon" width="15" height="15" src="../media/color-mode.svg" alt="color mode button">
+							<img class="format-icon" width="15" height="15" src="../media/mic.svg" alt="color mode button">
 						</div>
+						<div>
 						<p>Logline, insert a description</p>
+						</div>
 					</div>
 					
 				</div>
 
-				<div class="content-box" class="policy" class="podcast">
-					<img srcset="" alt="thumbnail">
+				<div class="content-box policy podcast">
+					<div class="thumbnail">
+						<img srcset="" alt="thumbnail">
+					</div>
 
 					<div class="abt-box">
-						<div>
+						<div class="title-line">
 							<h4>TITLE 3</h4>
-							<img class="format-icon" width="15" height="15" src="../media/color-mode.svg" alt="color mode button">
+							<img class="format-icon" width="15" height="15" src="../media/mic.svg" alt="color mode button">
 						</div>
+						<div>
 						<p>Logline, insert a description</p>
+						</div>
 					</div>
 				</div>
 
-				<div class="content-box" class="action" class="v-essay">
-					<img srcset="" alt="thumbnail">
+				<div class="content-box action v-essay">
+					<div class="thumbnail">
+						<img srcset="" alt="thumbnail">
+					</div>
 
 					<div class="abt-box">
-						<div>
+						<div class="title-line">
 							<h4>TITLE 4</h4>
-							<img class="format-icon" width="20" height="20" src="../media/color-mode.svg" alt="color mode button">
+							<img class="format-icon" width="20" height="20" src="../media/video.svg" alt="color mode button">
 						</div>
+
+						<div>
 						<p>Logline, insert a description</p>
+						</div>
+
 					</div>
 				</div>
 
-				<div class="content-box" class="teacher" class="interview">
-					<img srcset="" alt="thumbnail">
+				<div class="content-box teacher interview">
+					<div class="thumbnail">
+						<img srcset="" alt="thumbnail">
+					</div>
 
 					<div class="abt-box">
-						<div>
+						<div class="title-line">
 							<h4>TITLE 5</h4>
-							<img class="format-icon" width="20" height="20" src="../media/color-mode.svg" alt="color mode button">
+							<img class="format-icon" width="20" height="20" src="../media/person.svg" alt="color mode button">
 						</div>
+						
+						<div>
 						<p>Logline, insert a description</p>
+						</div>
+
 					</div>
 				</div>
 
-				<div class="content-box" class="action" class="interview">
-					<img srcset="" alt="thumbnail">
+				<div class="content-box action interview">
+					<div class="thumbnail">
+						<img srcset="" alt="thumbnail">
+					</div>
 
 					<div class="abt-box">
-						<div>
+						<div class="title-line">
 							<h4>TITLE 6</h4>
-							<img class="format-icon" width="20" height="20" src="../media/color-mode.svg" alt="color mode button">
+							<img class="format-icon" width="20" height="20" src="../media/person.svg" alt="color mode button">
 						</div>
+						
+
+						<div>
 						<p>Logline, insert a description</p>
+						</div>
+
+					</div>
+				</div>
+
+				<div class="content-box policy reaction">
+					<div class="thumbnail">
+						<img srcset="" alt="thumbnail">
+					</div>
+
+					<div class="abt-box">
+						<div class="title-line">
+							<h4>TITLE 6</h4>
+							<img class="format-icon" width="20" height="20" src="../media/eye.svg" alt="color mode button">
+						</div>
+						
+
+						<div>
+						<p>Logline, insert a description</p>
+						</div>
+
 					</div>
 				</div>
 			</div>
@@ -140,13 +273,13 @@
 		</div>
 
 		<div id="sect-3" class="media-box">
-			<div class= "nav-bttn">
-				<img>
-				<button id="view-research-bttn">View the Research</button>
+			<div id="about-push" class= "nav-bttn">
+				<img srcset="" alt="about img">
+				<button id="about-EMIT-bttn" class="about-EMIT-bttn">About EMIT</button>
 			</div>
-			<div class= "nav-bttn">
-				<img>
-				<button id="about-proj-bttn">About EMIT</button>
+			<div id ="research-push" class= "nav-bttn">
+				<img srcset="" alt="research img">
+				<button id="view-research-bttn">View the Research</button>
 			</div>
 		</div>
 

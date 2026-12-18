@@ -23,25 +23,21 @@
 			#research-push{	float:right;}
 			.nav-bttn{width: 49%;}
 		}
-		
-		img{
-			padding: 3em;
-		}
 
 		/*color for nav boxes*/
-			body.light-mode  #content-push{
+			/*body.light-mode  #content-push{
 				background-color: #7fe14c;
 				border: solid #7fe14c;
-			}
+			}*/
 
 			body.dark-mode #content-push{
 				border: solid #7fe14c;
 				background-color: transparent;
 			}
 
-			body.light-mode  #research-push{
+			/*body.light-mode  #research-push{
 				background-color: #ffd966;
-			}
+			}*/
 
 			body.dark-mode #research-push{
 				border: solid #ffd966;
@@ -81,6 +77,9 @@
 			background: white;
 			font-size: 30px;
 		}
+			.stock-img{
+				padding: 3em;
+			}
 
 
 
@@ -99,16 +98,16 @@
 			<div id="mode-button">
 				<button id="color-mode-button" class="color-mode-button">
 				
-				<img width="20" height="0" src="./media/color-mode.svg" alt="color mode button">
+				<img width="15" height="15" src="./media/color-mode.svg" alt="color mode button">
 				<span id="color-mode-label">Dark Mode</span>
 				</button>
 			</div>
 		</div>
 
 		<div id="nav-bar" >
-			<div class="nav-1">about</div>
-			<div class="nav">content</div>
-			<div class="nav">research</div>
+			<div class="nav-1"><a href="./index.html#sect-3">about</a></div>
+			<div class="nav"><a href="./Pages/content.html">content</a></div>
+			<div class="nav"><a href="./Pages/research.html">research</a></div>
 			<div class="nav">get involved</div>
 		</div>
 
@@ -125,11 +124,11 @@
 
 		<div id="sect-2" class="media-box push-box">
 			<div id="content-push" class= "nav-bttn">
-				<img srcset="./media/content-640x425.jpg 480w, ./media/content-1920x1275.jpg 960x" alt="content img">
+				<img class="stock-img" srcset="./media/content-640x425.jpg 480w, ./media/content-1920x1275.jpg 960x" alt="content img">
 				<button id="explore-content-bttn" class="explore-content-bttn">Explore Content</button>
 			</div>
 			<div id ="research-push" class= "nav-bttn">
-				<img srcset="./media/research-640x427.jpg 480w, ./media/research-1920x1280.jpg 960x" alt="research img">
+				<img class="stock-img" srcset="./media/research-640x427.jpg 480w, ./media/research-1920x1280.jpg 960x" alt="research img">
 				<button id="view-research-bttn" class="view-research-bttn">View the Research</button>
 
 			</div>

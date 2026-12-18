@@ -3,7 +3,7 @@ let themeWanted = document.querySelector('#theme');
 
 let content = document.querySelectorAll('.content-box');
 
-const message = document.getElementById('no-results')
+const message = document.getElementById('no-results');
 
 function FilterContent(){
 	

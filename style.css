@@ -48,7 +48,6 @@
 .text-box{
 	grid-column-start: 2; grid-column-end: 3;
 	
-	border:solid red;
 	padding: 2em 6em;
 	margin: 4em 0em;
 }
@@ -84,7 +83,7 @@ body{
 }
 
 
-/*light mode coloring*/
+/*light mode coloring, logo */
 
 body.light-mode {
 	background: white;
@@ -92,13 +91,20 @@ body.light-mode {
 	
 }
 
-/*dark mode coloring*/
+body.dark-mode .light-mode-logo{
+			display: none;
+		}
+
+/*dark mode coloring, logo*/
 
 body.dark-mode {
 	background: black;
 	color: white;
 }
 
+body.light-mode .dark-mode-logo{
+			display: none;
+		}
 
 /*text specifications*/
 @media(min-width:769px){
@@ -106,3 +112,9 @@ body.dark-mode {
 	.text-box{font-size: 150%}
 }
 
+
+/*logo sizing*/
+.mobl-logo{
+	width: 300px;
+	height: 160px;
+}

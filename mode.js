@@ -1,7 +1,7 @@
 let colorModeButton = document.querySelector('#color-mode-button');
 let colorModeLabel = document.querySelector('#color-mode-label');
 let pageBody = document.querySelector("body");
-let logo = "";
+
 
 function toggleColorMode(){
   pageBody.classList.toggle("dark-mode");
@@ -16,3 +16,5 @@ function toggleColorMode(){
 }
 
 colorModeButton.addEventListener("click", toggleColorMode);
+
+/*Responsive logo by mode and mediaQuery*/

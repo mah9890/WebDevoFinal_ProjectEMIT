@@ -11,7 +11,7 @@
 	</head>
 
 	<style>
-	/*responsive layout for mid-page nav buttons*/
+/*responsive layout for mid-page nav buttons*/
 		.nav-bttn{
 			display: flex;
 			flex-direction: column;
@@ -58,7 +58,7 @@
 
 		.thumbnail{ width:40%;}
 	
-/*desktop display for content boxes*/
+	/*desktop display for content boxes*/
 	@media (min-width: 769px) {
 		#filter-bttns{
 			display: flex;
@@ -80,21 +80,83 @@
 	}	
 
 	/*coloring for content boxes by type*/
-	.podcast{
-		background-color: #ffd966;
-	}
+		.podcast{
+			background-color: #ffd966;
+		}
 
-	.v-essay{
-		background-color: #47bfff;
-	}
+		.v-essay{
+			background-color: #47bfff;
+		}
 
-	.interview{
-		background-color: #7fe14c;
-	}
+		.interview{
+			background-color: #7fe14c;
+		}
 
-	.reaction{
-		background-color: #ff5a91;
-	}
+		.reaction{
+			background-color: #ff5a91;
+		}
+
+	/*color for nav boxes*/
+			/*body.light-mode  #content-push{
+				background-color: #7fe14c;
+				border: solid #7fe14c;
+			}*/
+
+			body.dark-mode #about-push{
+				border: solid #7fe14c;
+				background-color: transparent;
+			}
+
+			/*body.light-mode  #research-push{
+				background-color: #ffd966;
+			}*/
+
+			body.dark-mode #research-push{
+				border: solid #ffd966;
+				background-color: transparent;
+			}
+
+	/*button styling*/
+			body.light-mode #view-research-bttn{
+				border: #ff5a91 solid;
+				margin: 0em 2em 1em;
+				color: #ff5a91;
+				background: white;
+				font-size: 30px;
+			}
+
+			body.dark-mode #view-research-bttn{
+				border: #ff5a91 solid;
+				margin: 0em 2em 1em;
+				color: #ff5a91;
+				background: transparent;
+				font-size: 30px;
+			}
+
+			body.dark-mode #about-EMIT-bttn{
+				border: #47bfff solid;
+				margin: 0em 2em 1em;
+				color: #47bfff ;
+				background: transparent;
+				font-size: 30px;
+			}
+
+			body.light-mode #about-EMIT-bttn{
+				border: #47bfff solid;
+				margin: 0em 2em 1em;
+				color: #47bfff;
+				background: white;
+				font-size: 30px;
+			}
+				.stock-img{
+					padding: 3em;
+				}
+
+	/*content boxes*/
+	/* Class used by JS to hide non-matching items */
+		.hidden {
+		  display: none;
+		}
 
 
 
@@ -146,7 +208,7 @@
 				<div id="format-filter" class="filter-bttns">
 					<label for="format">Format:</label>
 					<select id="format" name="format">
-						<option value="" disabled selected>Select a format...</option>
+						<option value="all">All</option>
 						<option value="podcast">Podcast</option>
 						<option value="v-essay">Video Essay</option>
 						<option value="interview">Expert Interview</option>
@@ -156,7 +218,7 @@
 				<div id="theme-filter" class= "filter-bttns">
 					<label for="theme">Theme</label>
 					<select id="theme" name="theme">
-						<option value="" disabled selected>Select a theme...</option>
+						<option value="all">All</option>
 						<option value="HEI">Higher Education</option>
 						<option value="policy">Education Policy</option>
 						<option value="action">Community Action</option>
@@ -166,6 +228,9 @@
 			</div>
 
 			<div id="results-box">
+
+				<p id="no-results"></p>
+
 				<div class="content-box HEI podcast">
 					<div class="thumbnail">
 						<img srcset="" alt="thumbnail">
@@ -278,14 +343,17 @@
 
 		<div id="sect-3" class="media-box">
 			<div id="about-push" class= "nav-bttn">
-				<img srcset="" alt="about img">
+				<img class="stock-img" srcset="../Media/about-640.jpg 480w, ../media/about-1920.jpg 960x" alt="about img">
 				<button id="about-EMIT-bttn" class="about-EMIT-bttn">About EMIT</button>
 			</div>
-			<div id ="research-push" class= "nav-bttn">
-				<img srcset="" alt="research img">
+			<div id="research-push" class= "nav-bttn">
+				<img class="stock-img" srcset="../Media/research-640x427.jpg 480w, ../media/research-1920x1280.jpg 960x" alt="research img">
 				<button id="view-research-bttn">View the Research</button>
 			</div>
 		</div>
+
+		<script src="../mode.js"></script>
+		<script src="./content.js"></script>
 
 
 

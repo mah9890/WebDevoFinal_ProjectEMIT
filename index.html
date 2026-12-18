@@ -11,15 +11,79 @@
 		.nav-bttn{
 			display: flex;
 			flex-direction: column;
-
-			border:solid red;	
+			/*display: grid;
+			grid-template-columns: 1fr;
+			grid-template-rows: 1fr 1fr;
+			gap: 1em;*/
 		}
+
 
 		@media(min-width:769px){
-			#content-push{ float:right;}
-			#research-push{	float:left;}
+			#content-push{ float:left;}
+			#research-push{	float:right;}
 			.nav-bttn{width: 49%;}
 		}
+		
+		img{
+			padding: 3em;
+		}
+
+		/*color for nav boxes*/
+			body.light-mode  #content-push{
+				background-color: #7fe14c;
+				border: solid #7fe14c;
+			}
+
+			body.dark-mode #content-push{
+				border: solid #7fe14c;
+				background-color: transparent;
+			}
+
+			body.light-mode  #research-push{
+				background-color: #ffd966;
+			}
+
+			body.dark-mode #research-push{
+				border: solid #ffd966;
+				background-color: transparent;
+			}
+
+		/*button styling*/
+
+		body.light-mode #view-research-bttn{
+			border: #ff5a91 solid;
+			margin: 0em 2em 1em;
+			color: #ff5a91;
+			background: white;
+			font-size: 30px;
+		}
+
+		body.dark-mode #view-research-bttn{
+			border: #ff5a91 solid;
+			margin: 0em 2em 1em;
+			color: #ff5a91;
+			background: transparent;
+			font-size: 30px;
+		}
+
+		body.dark-mode #explore-content-bttn{
+			border: #47bfff solid;
+			margin: 0em 2em 1em;
+			color: #47bfff ;
+			background: transparent;
+			font-size: 30px;
+		}
+
+		body.light-mode #explore-content-bttn{
+			border: #47bfff solid;
+			margin: 0em 2em 1em;
+			color: #47bfff;
+			background: white;
+			font-size: 30px;
+		}
+
+
+
 
 
 
@@ -29,14 +93,13 @@
 	<div id="layout">
 
 		<div id="title-bar">	
-			<div id="logo" >
-				<img src="" alt="Project Emit Logo">
+			<div id="logo">
 			</div>
 
 			<div id="mode-button">
 				<button id="color-mode-button" class="color-mode-button">
 				
-				<img width="20" height="0" src="media/color-mode.svg" alt="color mode button">
+				<img width="20" height="0" src="./media/color-mode.svg" alt="color mode button">
 				<span id="color-mode-label">Dark Mode</span>
 				</button>
 			</div>
@@ -60,14 +123,14 @@
 			<p id="subtitle">What if changing how we create media could change policy?</p>
 		</div>
 
-		<div id="sect-2" class="media-box" class="push-box">
+		<div id="sect-2" class="media-box push-box">
 			<div id="content-push" class= "nav-bttn">
-				<img srcset="" alt="content img">
+				<img srcset="./media/content-640x425.jpg 480w, ./media/content-1920x1275.jpg 960x" alt="content img">
 				<button id="explore-content-bttn" class="explore-content-bttn">Explore Content</button>
 			</div>
 			<div id ="research-push" class= "nav-bttn">
-				<img srcset="" alt="research img">
-				<button id="view-research-bttn">View the Research</button>
+				<img srcset="./media/research-640x427.jpg 480w, ./media/research-1920x1280.jpg 960x" alt="research img">
+				<button id="view-research-bttn" class="view-research-bttn">View the Research</button>
 
 			</div>
 		</div>
@@ -82,6 +145,8 @@
 
 		<div id="sect-4">
 		</div>
+
+		<script src="./mode.js"></script>
 
 	</div>
 	</body>

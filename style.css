@@ -11,7 +11,7 @@
 	grid-row-start: 1;grid-row-end:2;
 
 	padding: 2em 1em;
-	border:solid red;
+	/*border:solid red;*/
 }
 	#logo{
 		float:left;
@@ -48,8 +48,9 @@
 .text-box{
 	grid-column-start: 2; grid-column-end: 3;
 	
-	border:solid red;
+	/*border:solid red;*/
 	padding: 2em 2em;
+	margin: 4em 0em;
 }
 
 #sect-1{
@@ -62,7 +63,7 @@
 	
 	object-fit: fill;
 
-	border:solid red;
+	/*border:solid red;*/
 
 }
 
@@ -70,7 +71,7 @@
 .interactive-box{
 	grid-column-start:2; grid-column-end: 3;
 
-	border:solid red;
+	/*border:solid red;*/
 	padding: 0em 2em;
 }
 
@@ -81,3 +82,20 @@ body{
   font-weight: 300;
   font-style: normal;
 }
+
+
+/*light mode coloring*/
+
+body.light-mode {
+	background: white;
+	color: black;
+	
+}
+
+/*dark mode coloring*/
+
+body.dark-mode {
+	background: black;
+	color: white;
+}
+

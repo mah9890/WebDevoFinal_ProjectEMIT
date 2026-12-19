@@ -120,24 +120,3 @@ body.light-mode .dark-mode-logo{
 }
 
 
-/*research page, timeline */
-#timeline{
-	display: flex;
-	flex-direction: column;
-	align-items: space-evenly;
-	gap: 1em;
-}
-
-.timeline-sq{
-	padding: 2em;
-	border: red solid;
-	width: 450px;
-}
-
-.date-wrapper{
-	border: dashed blue;
-}
-
-.key-insights{
-	border: dashed green;
-}

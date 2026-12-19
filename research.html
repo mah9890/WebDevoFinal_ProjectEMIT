@@ -12,17 +12,63 @@
 
 	<style>
 		
-		{box-sizing: border-box;}
+		*{box-sizing: border-box;}
 
-		body, #layout, #sect-2 {
+		body, #layout, #sect-3 {
 	    max-width: 100%;
 	    overflow-x: hidden;
 	  	}
 
+
+		/*research page, timeline */
+		#timeline{
+			display: flex;
+			flex-direction: column;
+			align-items: space-evenly;
+			gap: 1em;
+		}
+
+		.timeline-sq{
+			padding: 2em;
+			border: red solid;
+			width: 100%;
+		}
+
+		.date-wrapper{
+			border: dashed blue;
+		}
+
+		.key-insights{
+			border: dashed green;
+		}
+
 		@media(min-width: 769px){
-			#timeline{flex-direction: row; overflow-x: scroll; width: 100%; gap: 1em; padding-bottom: 15px}
+			#timeline{
+				flex-direction: row; overflow-x: scroll; width: 100%; gap: 1em; padding-bottom: 15px}
 			.timeline-sq {width:450px; flex-shrink: 0;};
 		}
+		
+		@media (min-width: 769px){
+			#sect-2{display: flex;}
+			#race-box{
+				float: right;
+				border: red solid;}
+		}
+
+		.graph{
+			border: yellow solid;
+		}
+
+		#race-box{
+			border: #ff5a91 solid;
+			padding: 1em;
+		}
+
+		#intro-box{
+			padding: 1em;
+			margin-right: 2em;
+		}
+
 	</style>
 
 	<body class="light-mode">
@@ -63,18 +109,88 @@
 
 		<div id="sect-1" class="text-box">
 			<h1>Research</h1>
-			<h3>Explore the results with the interactive timeline below.</h3>
+			<h3>Explore the results with the interactive dashboard below.</h3>
 			<p id="subtitle"> How is education depicted in television and what does it mean for us? We surveyed 120+ hours of popular television across 70 years to find out. </p>
 		</div>
 
+		<div id="sect-2" class ="interactive-box">
+			<div id="intro-box" class="text-box">
+				<h2>At a Glance</h2>
+				<ul>
+					<li><b>Minority Representation has gone up.</b> Across gender, ethnicity, and class, we are seeing more representation in TV classrooms among both students and teachers.</li>
+					<li><b>Education quality has become more important.</b> It's no longer about simply getting an education but what kind, and the quality of education students recieve is being widely discussed.</li>
+					<li><b>Institutions have become the problem</b>Early depictions of schools were neutral, but modern depictions are clear and consistent that internal politics are the causes of key issues relevant to everday students.</li>
+				</ul>
+			</div>
+			<div id="race-box">
+				<div>
+					<h2>Representation Through the Decades</h2>
+					<p>Select a graph to explore how media representation of students has evolved.</p>
+				</div>
 
-		<div id="sect-2" class="interactive-box" >
+				<div id="graph-filter" class="filter-bttns">
+					<label for="graph-type">Graphs:</label>
+					<select id="graph-type" name="graph-type">
+						<option value="" disabled selected>Select a Graph...</option>
+						<option value="1950-Race">1950 - Race</option>
+						<option value="1970-Race">1970 - Race</option>
+						<option value="1990-Race">1950 - Race</option>
+						<option value="1980-Race">1980 - Race</option>
+						<option value="2000-Race">1980 - Race</option>
+						<option value="2020-Race">1980 - Race</option>
+						<option value="Gender-Decade">Gender by Decade</option>
+						<option value="LGBTQ-Decade">LGBTQ+ by Decade</option>
+					</select>
+				</div>
+
+				<div id="graph-viewbox">
+					<div id="" class="graph">
+						<img>
+						<p></p>
+					</div>
+					<div id="" class="graph">
+						<img>
+						<p></p>
+					</div>
+					<div id="" class="graph">
+						<img>
+						<p></p>
+					</div>
+					<div id="" class="graph">
+						<img>
+						<p></p>
+					</div>
+					<div id="" class="graph">
+						<img>
+						<p></p>
+					</div>
+					<div id="" class="graph">
+						<img>
+						<p></p>
+					</div>
+					<div id="" class="graph">
+						<img>
+						<p></p>
+					</div>
+					<div id="" class="graph">
+						<img>
+						<p></p>
+					</div>
+					<div id="" class="graph">
+						<img>
+						<p></p>
+					</div>
+
+				</div>
+
+			</div>
+		</div>
+
+		<div id="sect-3" class="interactive-box">
 			<div>
-				<h2> Timeline</h2>
+				<h2>Timeline</h2>
 				<p>Scroll to explore education in media through the decades.</p>
 			</div>
-
-
 
 			<div id="timeline" class="timeline-wrapper">
 				<div id="1960-timeline" class="timeline-sq">
@@ -149,7 +265,7 @@
 							</ul>
 						</p>
 
-						<h>Key Insights</h5>
+						<h5>Key Insights</h5>
 						<p>As teen dramas take over, depictions of education in the 90s continue to become more of a backdrop to students ongoing personal lives and relationships. Shows depict student's stuggle to access and survive higher education, in between more significant plotlines. Often education serves as a opportunity for conflict or a vehicle used to follow ones dreams. Though there's more concern for economic sucess, it's not the sole motivator for charachters to pursue education.</p>
 					</div>
 				</div>
@@ -225,6 +341,9 @@
 				</div>
 
 			</div>
+		</div>
+
+		
 			
 
 

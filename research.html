@@ -11,6 +11,18 @@
 	</head>
 
 	<style>
+		
+		{box-sizing: border-box;}
+
+		body, #layout, #sect-2 {
+	    max-width: 100%;
+	    overflow-x: hidden;
+	  	}
+
+		@media(min-width: 769px){
+			#timeline{flex-direction: row; overflow-x: scroll; width: 100%; gap: 1em; padding-bottom: 15px}
+			.timeline-sq {width:450px; flex-shrink: 0;};
+		}
 	</style>
 
 	<body class="light-mode">
@@ -18,13 +30,13 @@
 		<div id="title-bar">	
 			<div id="logo">
 				<picture class="dark-mode-logo">
-					<source class = "web-logo" media="(min-width:769px)" srcset="./Media/webLogo-dark.png"> 
-					<img class ="mobl-logo" src="./Media/moblLogo-dark1.png" alt="Project EMIT dark Logo blue"> 
+					<source class = "web-logo" media="(min-width:769px)" srcset="../Media/webLogo-dark.png"> 
+					<img class ="mobl-logo" src="../Media/moblLogo-dark1.png" alt="Project EMIT dark Logo blue"> 
 				</picture>
 
 				<picture class="light-mode-logo">
-					<source class = "web-logo" media="(min-width:796px)" srcset="./Media/webLogo-light.png">
-					<img class ="mobl-logo" src="./Media/moblLogo-light3.png" alt="Project EMIT light Logo pink">
+					<source class = "web-logo" media="(min-width:796px)" srcset="../Media/webLogo-light.png">
+					<img class ="mobl-logo" src="../Media/moblLogo-light3.png" alt="Project EMIT light Logo pink">
 				</picture>
 			</div>
 			
@@ -51,11 +63,171 @@
 
 		<div id="sect-1" class="text-box">
 			<h1>Research</h1>
-			<h3>Explore the results with the interactive dashboard below.</h3>
+			<h3>Explore the results with the interactive timeline below.</h3>
 			<p id="subtitle"> How is education depicted in television and what does it mean for us? We surveyed 120+ hours of popular television across 70 years to find out. </p>
 		</div>
 
-		
+
+		<div id="sect-2" class="interactive-box" >
+			<div>
+				<h2> Timeline</h2>
+				<p>Scroll to explore education in media through the decades.</p>
+			</div>
+
+
+
+			<div id="timeline" class="timeline-wrapper">
+				<div id="1960-timeline" class="timeline-sq">
+					<div class="date-wrapper">
+						<h4>The 1950's and '60's</h4>
+					</div>
+
+					<div class="key-insights">
+						<p>Shows included:
+							<ul>
+								<li>Father Knows Best (1954)</li>
+								<li>Bonanza (1959)</li>
+								<li>My Three Sons (1960)</li>
+								<li>The Beverly Hillbillies (1962)</li>
+							</ul>
+						</p>
+
+						<h5>Key Insights</h5>
+						<p>Early depictions of education are often featured in family-centric shows, where education is part of the standard fare for middle class white families. Higher education especially is seen as optional, but encouraged for young men and women or stay at home mothers looking to brush up on their typing skills. It often tied to class or career sucess, aside from the case of <i>The Beverly Hillbillies</i>.</p>
+					</div>
+				</div>
+				
+				<div id="1970-timeline" class="timeline-sq">
+					<div class="date-wrapper">
+						<h4> The 1970's</h4>
+					</div>
+
+					<div class="key-insights">
+						<p>Shows included:
+							<ul>
+								<li>The Waltons (1972)</li>
+								<li>Little House on the Prarie (1974)</li>
+								<li>The Paper Chase (1978)</li>
+							</ul>
+						</p>
+
+						<h5>Key Insights</h5>
+						<p>Similar to the 60s, early 70s depictions focus on family responses to education. Students, often white and working class, carefully weigh the benefits of education, often to follow some sort of dream rather than economic success, with the costs of leaving family and the literal costs of attending schools. Later, <i>The Paper Chase</i> depicts students navigating Higher education on their own, a depiction more similar to what we might see today. Male leads appaer pursuing education twice as often as females. </p>
+					</div>
+				</div>
+				
+				<div id="1980-timeline" class="timeline-sq">
+					<div class="date-wrapper">
+						<h4>The 1980's</h4>
+					</div>
+
+					<div class="key-insights">
+						<p>Shows included:
+							<ul>
+								<li>A Different World (1987)</li>
+								<li>Saved By the Bell (1989)</li>
+								<li>The Facts of Life (1979)</li>
+							</ul>
+						</p>
+
+						<h5>Key Insights</h5>
+						<p>In 1980s, depictions of education, especially for k-12 boomed. Many shows still featured middle- or upper-class students, but racial diversity increased to include African-American and Hispanic students as series regulars. These depictions fully moved away from the family home to focus on the students and teachers themselves, often set primarily in the school enviornment.</p>
+					</div>
+				</div>
+				
+				<div id="1990-timeline" class="timeline-sq">
+					<div class="date-wrapper">
+						<h4>The 1990's</h4>
+					</div>
+
+					<div class="key-insights">
+						<p>Shows included:
+							<ul>
+								<li>A Different World (1987)</li>
+								<li>Felicity (1989)</li>
+								<li>Dawson's Creek</li>
+							</ul>
+						</p>
+
+						<h>Key Insights</h5>
+						<p>As teen dramas take over, depictions of education in the 90s continue to become more of a backdrop to students ongoing personal lives and relationships. Shows depict student's stuggle to access and survive higher education, in between more significant plotlines. Often education serves as a opportunity for conflict or a vehicle used to follow ones dreams. Though there's more concern for economic sucess, it's not the sole motivator for charachters to pursue education.</p>
+					</div>
+				</div>
+				
+				<div id="2000-timeline" class="timeline-sq">
+					<div class="date-wrapper">
+						<h4>The 2000's</h4>
+					</div>
+
+					<div class="key-insights">
+						<p>Shows included:
+							<ul>
+								<li>Felicity (1989)</li>
+								<li>Dawson's Creek</li>
+								<li>Gilmore Girls</li>
+								<li>Family Guy</li>
+								<li>Gossip Girl</li>
+								<li>Community</li>
+							</ul>
+						</p>
+
+						<h5>Key Insights</h5>
+						<p>The 2000s mark the begining of a trend in the importance of education quality. As depictions of education begin to turn from just the upper- and middle- classes to include working class students in need of economic aid, more time is given to discussion of what makes an education "worth it." Diversity continues to increase and education is increasingly connected to outcomes, opportunities, and workforce preperation.</p>
+					</div>
+				</div>
+				
+				<div id="2010-timeline" class="timeline-sq">
+					<div class="date-wrapper">
+						<h4>The 2010's</h4>
+					</div>
+
+					<div class="key-insights">
+						<p>Shows included:
+							<ul>
+								<li>Hellcats</li>
+								<li>Commmunity</li>
+								<li>Suits</li>
+								<li>How to Get Away with Murder</li>
+								<li>The Magicians</li>
+								<li>Dear White People</li>
+								<li>Grownish</li>
+								<li>All-American</li>
+							</ul>
+						</p>
+
+						<h5>Key Insights</h5>
+						<p>As TV explodes, so do depictions of education (Note that children's shows have been left out). Depictions continue to focus on student experiances, but now less often feature authority figures as helpful mentors, but as obstacles that are part of systemic issues in educational institutions. Most often the institutions themselves create the obstacles students face alongside their peers, as opposed to earlier depictions which focused on group dynamics with the institution as a backdrop. Depictions also get more specific in focus from community college and law students to athletes and magicians.</p>
+					</div>
+				</div>
+				
+				<div id="2020-timeline" class="timeline-sq">
+					<div class="date-wrapper">
+						<h4>The 2020's</h4>
+					</div>
+
+					<div class="key-insights">
+						<p>Shows included:
+							<ul>
+								<li>All American</li>
+								<li>All American-Homecoming</li>
+								<li>Young Sheldon</li>
+								<li>The Sex Lives of College Girls</li>
+								<li>You</li>
+								<li>The Chair</li>
+								<li>Abbott Elementary</li>
+								<li>The English Teacher</li>
+							</ul>
+						</p>
+
+						<h5>Key Insights</h5>
+						<p>(Updated 2025) Depictions of education continue to increase, but often focusing on the perspective of institutional stakeholders, instead of just students, especially after 2024. Early depictions focus on students fighting institutional opression at education institutions in order to achieve their dreams and secure a future, while latter depictions show the tumultous, often melancholic lives and struggles of the workers in colleges and schools. These later depictions feature a more mature vibe, but maintain the increased ethnic, socio-economic, and gender diversity that began in the early 2000s.</p>
+					</div>
+				</div>
+
+			</div>
+			
+
+
 
 
 		<script src="../mode.js"></script>

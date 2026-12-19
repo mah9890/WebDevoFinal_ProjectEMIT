@@ -69,6 +69,12 @@
 			margin-right: 2em;
 		}
 
+		/*graph boxes*/
+	/* Class used by JS to hide non-matching items */
+		.hidden {
+		  display: none;
+		}
+
 	</style>
 
 	<body class="light-mode">
@@ -134,49 +140,42 @@
 						<option value="" disabled selected>Select a Graph...</option>
 						<option value="1950-Race">1950 - Race</option>
 						<option value="1970-Race">1970 - Race</option>
-						<option value="1990-Race">1950 - Race</option>
-						<option value="1980-Race">1980 - Race</option>
-						<option value="2000-Race">1980 - Race</option>
-						<option value="2020-Race">1980 - Race</option>
+						<option value="1990-Race">1990 - Race</option>
+						<option value="2000-Race">2000 - Race</option>
+						<option value="2020-Race">2020 - Race</option>
 						<option value="Gender-Decade">Gender by Decade</option>
 						<option value="LGBTQ-Decade">LGBTQ+ by Decade</option>
 					</select>
 				</div>
 
 				<div id="graph-viewbox">
-					<div id="" class="graph">
+					<p id="no-results"></p>
+
+					<div id="" class="graph 1950-Race hidden">
 						<img>
 						<p></p>
 					</div>
-					<div id="" class="graph">
+					<div id="" class="graph 1970-Race hidden">
 						<img>
 						<p></p>
 					</div>
-					<div id="" class="graph">
+					<div id="" class="graph 1990-Race hidden">
 						<img>
 						<p></p>
 					</div>
-					<div id="" class="graph">
+					<div id="" class="graph 2000-Race hidden">
 						<img>
 						<p></p>
 					</div>
-					<div id="" class="graph">
+					<div id="" class="graph 2020-Race hidden">
 						<img>
 						<p></p>
 					</div>
-					<div id="" class="graph">
+					<div id="" class="graph Gender-Decade hidden">
 						<img>
 						<p></p>
 					</div>
-					<div id="" class="graph">
-						<img>
-						<p></p>
-					</div>
-					<div id="" class="graph">
-						<img>
-						<p></p>
-					</div>
-					<div id="" class="graph">
+					<div id="" class="graph LGBTQ-Decade hidden">
 						<img>
 						<p></p>
 					</div>
@@ -348,7 +347,7 @@
 
 
 
-
+		<script src="./graph-filter.js"></script>
 		<script src="../mode.js"></script>
 
 

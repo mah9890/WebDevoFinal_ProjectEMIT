@@ -11,7 +11,7 @@
 	</head>
 
 	<style>
-		
+	/*layout to ensure timeline works*/
 		*{box-sizing: border-box;}
 
 		body, #layout, #sect-3 {
@@ -19,8 +19,7 @@
 	    overflow-x: hidden;
 	  	}
 
-
-		/*research page, timeline */
+	/*research page, timeline */
 		#timeline{
 			display: flex;
 			flex-direction: column;
@@ -45,26 +44,27 @@
 		.key-insights h5{
 			font-size: 125%;
 		}
+	/*representation graph box*/
 
-		.graph{
-			border: yellow solid;
-			object: fill;
+		.graph img{
+			object-fit: cover;
+			width: 100%;
+			height: 100%;
 		}
 
 		#race-box{
 			border: #ff5a91 solid;
 			padding: 1em;
+			width:fit-content;
+			height: fit-content;
+
 		}
-
-			#race-box img{
-
-			}
 
 		#intro-box{
 			padding: 1em;
 			margin-right: 2em;
 		}
-
+	/*responsive layout styling*/
 		@media(min-width: 769px){
 			#timeline{
 				flex-direction: row; overflow-x: scroll; width: 100%; gap: 1em; padding-bottom: 15px;}
@@ -172,9 +172,12 @@
 			<div id="intro-box" class="text-box">
 				<h2>At a Glance</h2>
 				<ul>
-					<li><b>Minority Representation has gone up.</b> Across gender, ethnicity, and class, we are seeing more representation in TV classrooms among both students and teachers.</li>
-					<li><b>Education quality has become more important.</b> It's no longer about simply getting an education but what kind, and the quality of education students recieve is being widely discussed.</li>
-					<li><b>Institutions have become the problem.</b> Early depictions of schools were neutral, but modern depictions are clear and consistent that internal politics are the causes of key issues relevant to everday students.</li>
+					<li><b style="font-weight: 500;">Minority Representation has gone up.</b></li>
+					<p>Across gender, ethnicity, and class, we are seeing more representation in TV classrooms among both students and teachers.</p>
+					<li><b style="font-weight: 500;">Education quality has become more important.</b></li>
+					<p>It's no longer about simply getting an education but what kind of education students recieve, and the quality of education is being widely discussed.</p>
+					<li><b style="font-weight: 500;">Institutions have become the problem.</b></li>
+					<p>In early depictions, schools were neutral places, but modern depictions include clear and consistent messaging that internal politics determine the everday student experiance.</p>
 				</ul>
 			</div>
 			<div id="race-box">
@@ -201,31 +204,31 @@
 					<p id="no-results"></p>
 
 					<div id="" class="graph 1950-Race hidden">
-						<img>
+						<img srcset="../media/R1950-480.png 480w, ../media/R1950-960.png 960w" alt="Race representation in the decade 1950, pie chart">
 						<p></p>
 					</div>
 					<div id="" class="graph 1970-Race hidden">
-						<img>
+						<img srcset="../media/R1970-480.png 480w, ../media/R1970-960.png 960w" alt="Race representation in the decade 1970, pie chart">
 						<p></p>
 					</div>
 					<div id="" class="graph 1990-Race hidden">
-						<img>
+						<img srcset="../media/R1990-480.png 480w, ../media/R1990-960.png 960w" alt="Race representation in the decade 1990, pie chart">
 						<p></p>
 					</div>
 					<div id="" class="graph 2000-Race hidden">
-						<img>
+						<img srcset="../media/R2000-480.png 480w, ../media/R2000-960.png 960w" alt="Race representation in the decade 2000, pie chart">
 						<p></p>
 					</div>
 					<div id="" class="graph 2020-Race hidden">
-						<img>
+						<img srcset="../media/R1950-480.png 480w, ../media/R2020-960.png 960w" alt="Race representation in the decade 2020, pie chart">
 						<p></p>
 					</div>
 					<div id="" class="graph Gender-Decade hidden">
-						<img>
+						<img srcset="../media/gender-640.png 640w, ../media/gender-960.png 960w" alt="Gender representation by decade bar graph">
 						<p></p>
 					</div>
 					<div id="" class="graph LGBTQ-Decade hidden">
-						<img>
+						<img srcset="../media/LGBTQ-640.png 640w, ../media/LGBTQ-960.png 960w" alt="Gender representation by decade bar graph">
 						<p></p>
 					</div>
 

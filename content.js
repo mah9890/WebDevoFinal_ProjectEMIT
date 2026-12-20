@@ -47,4 +47,4 @@ formatWanted.addEventListener("change", FilterContent);
 themeWanted.addEventListener("change", FilterContent);
 
 /* Used AI for this part, specifically to combine the filter property. 
-Conversation linked here: */
+Conversation linked here: https://gemini.google.com/share/d/1AMYUwxM6vZ8916BdGsqGzNvXZ-nl_AYZ?usp=sharing */

@@ -30,21 +30,21 @@
 
 		.timeline-sq{
 			padding: 2em;
-			border: red solid;
 			width: 100%;
 		}
 
 		.date-wrapper{
-			border: dashed blue;
+			font-size: 125%;
+			padding-bottom: 0;
 		}
 
-		.key-insights{
-			border: dashed green;
+		.key-insights h5{
+			font-size: 125%;
 		}
 
 		@media(min-width: 769px){
 			#timeline{
-				flex-direction: row; overflow-x: scroll; width: 100%; gap: 1em; padding-bottom: 15px}
+				flex-direction: row; overflow-x: scroll; width: 100%; gap: 1em; padding-bottom: 15px;}
 			.timeline-sq {width:450px; flex-shrink: 0;};
 		}
 		
@@ -57,12 +57,17 @@
 
 		.graph{
 			border: yellow solid;
+			object: fill;
 		}
 
 		#race-box{
 			border: #ff5a91 solid;
 			padding: 1em;
 		}
+
+			#race-box img{
+
+			}
 
 		#intro-box{
 			padding: 1em;
@@ -102,10 +107,10 @@
 		</div>
 
 		<div id="nav-bar">
-			<div class="nav1">about</div>
-			<div class="nav">content</div>
-			<div class="nav">research</div>
-			<div class="nav">get involved</div>
+			<div class="nav1"><a href="">about</a></div>
+			<div class="nav"><a href="">content</a></div>
+			<div class="nav"><a href="">esearch</a></div>
+			<div class="nav"><a href="">get involved</a></div>
 		</div>
 
 		<div id="sect-vid" class="media-box">
@@ -125,7 +130,7 @@
 				<ul>
 					<li><b>Minority Representation has gone up.</b> Across gender, ethnicity, and class, we are seeing more representation in TV classrooms among both students and teachers.</li>
 					<li><b>Education quality has become more important.</b> It's no longer about simply getting an education but what kind, and the quality of education students recieve is being widely discussed.</li>
-					<li><b>Institutions have become the problem</b>Early depictions of schools were neutral, but modern depictions are clear and consistent that internal politics are the causes of key issues relevant to everday students.</li>
+					<li><b>Institutions have become the problem.</b>Early depictions of schools were neutral, but modern depictions are clear and consistent that internal politics are the causes of key issues relevant to everday students.</li>
 				</ul>
 			</div>
 			<div id="race-box">
@@ -192,7 +197,7 @@
 			</div>
 
 			<div id="timeline" class="timeline-wrapper">
-				<div id="1960-timeline" class="timeline-sq">
+				<div id="1960-timeline" class="timeline-sq" style= "border: #47bfff solid;">
 					<div class="date-wrapper">
 						<h4>The 1950's and '60's</h4>
 					</div>
@@ -212,12 +217,12 @@
 					</div>
 				</div>
 				
-				<div id="1970-timeline" class="timeline-sq">
-					<div class="date-wrapper">
+				<div id="1970-timeline" class="timeline-sq" style= "border: #7fe14c solid;">
+					<div class="date-wrapper text-box2">
 						<h4> The 1970's</h4>
 					</div>
 
-					<div class="key-insights">
+					<div class="key-insights text-box2">
 						<p>Shows included:
 							<ul>
 								<li>The Waltons (1972)</li>
@@ -231,12 +236,12 @@
 					</div>
 				</div>
 				
-				<div id="1980-timeline" class="timeline-sq">
-					<div class="date-wrapper">
+				<div id="1980-timeline" class="timeline-sq" style= "border: #ffd966 solid;">
+					<div class="date-wrapper text-box2">
 						<h4>The 1980's</h4>
 					</div>
 
-					<div class="key-insights">
+					<div class="key-insights text-box2">
 						<p>Shows included:
 							<ul>
 								<li>A Different World (1987)</li>
@@ -250,12 +255,12 @@
 					</div>
 				</div>
 				
-				<div id="1990-timeline" class="timeline-sq">
-					<div class="date-wrapper">
+				<div id="1990-timeline" class="timeline-sq" style= "border: #ff5a91 solid;">
+					<div class="date-wrapper text-box2">
 						<h4>The 1990's</h4>
 					</div>
 
-					<div class="key-insights">
+					<div class="key-insights text-box2">
 						<p>Shows included:
 							<ul>
 								<li>A Different World (1987)</li>
@@ -269,12 +274,12 @@
 					</div>
 				</div>
 				
-				<div id="2000-timeline" class="timeline-sq">
-					<div class="date-wrapper">
+				<div id="2000-timeline" class="timeline-sq" style= "border: #47bfff solid;">
+					<div class="date-wrapper text-box2">
 						<h4>The 2000's</h4>
 					</div>
 
-					<div class="key-insights">
+					<div class="key-insights text-box2">
 						<p>Shows included:
 							<ul>
 								<li>Felicity (1989)</li>
@@ -291,12 +296,12 @@
 					</div>
 				</div>
 				
-				<div id="2010-timeline" class="timeline-sq">
-					<div class="date-wrapper">
+				<div id="2010-timeline" class="timeline-sq" style= "border: #7fe14c solid;">
+					<div class="date-wrapper text-box2">
 						<h4>The 2010's</h4>
 					</div>
 
-					<div class="key-insights">
+					<div class="key-insights text-box2">
 						<p>Shows included:
 							<ul>
 								<li>Hellcats</li>
@@ -315,12 +320,12 @@
 					</div>
 				</div>
 				
-				<div id="2020-timeline" class="timeline-sq">
-					<div class="date-wrapper">
+				<div id="2020-timeline" class="timeline-sq" style= "border: #ffd966 solid;">
+					<div class="date-wrapper text-box2">
 						<h4>The 2020's</h4>
 					</div>
 
-					<div class="key-insights">
+					<div class="key-insights text-box2">
 						<p>Shows included:
 							<ul>
 								<li>All American</li>

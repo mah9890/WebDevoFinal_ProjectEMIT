@@ -11,6 +11,7 @@
 		.nav-bttn{
 			display: flex;
 			flex-direction: column;
+			margin: 1em;			
 			/*display: grid;
 			grid-template-columns: 1fr;
 			grid-template-rows: 1fr 1fr;
@@ -21,7 +22,7 @@
 		@media(min-width:769px){
 			#content-push{ float:left;}
 			#research-push{	float:right;}
-			.nav-bttn{width: 49%;}
+			.nav-bttn{width: 49%; margin: 0em;}
 		}
 
 		/*color for nav boxes*/
@@ -82,10 +83,6 @@
 			}
 
 
-
-
-
-
 	</style>
 
 	<body class="light-mode">
@@ -121,7 +118,9 @@
 		</div>
 
 		<div id="sect-vid" class="media-box">
-			<video></video>
+			<video autoplay loop muted playsinline>
+  				<source src="./Media/about-640.mp4" type="video/mp4">	
+			</video>
 		</div>
 
 		<div id="sect-1" class="text-box">

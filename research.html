@@ -28,6 +28,10 @@
 			gap: 1em;
 		}
 
+		#sect-3{
+			margin-top: 3em;
+		}
+
 		.timeline-sq{
 			padding: 2em;
 			width: 100%;
@@ -40,19 +44,6 @@
 
 		.key-insights h5{
 			font-size: 125%;
-		}
-
-		@media(min-width: 769px){
-			#timeline{
-				flex-direction: row; overflow-x: scroll; width: 100%; gap: 1em; padding-bottom: 15px;}
-			.timeline-sq {width:450px; flex-shrink: 0;};
-		}
-		
-		@media (min-width: 769px){
-			#sect-2{display: flex;}
-			#race-box{
-				float: right;
-				border: red solid;}
 		}
 
 		.graph{
@@ -74,11 +65,61 @@
 			margin-right: 2em;
 		}
 
+		@media(min-width: 769px){
+			#timeline{
+				flex-direction: row; overflow-x: scroll; width: 100%; gap: 1em; padding-bottom: 15px;}
+			.timeline-sq {width:450px; flex-shrink: 0;};
+			.text-box2{font-size: 150%};
+		}
+		
+		@media (min-width: 769px){
+			#sect-2{display: flex;}
+			#race-box{
+				float: right;
+				border: #ff5a91 solid;}
+			#intro-box{width:80%;}
+		}
+
 		/*graph boxes*/
 	/* Class used by JS to hide non-matching items */
 		.hidden {
 		  display: none;
 		}
+
+
+		/*link styling light mode*/
+			body.light-mode a{
+				color: black;
+				text-decoration: none;
+			}
+
+			body.light-mode a:visited{
+				color: #2E7CA6;
+			}
+
+			body.light-mode a:hover {
+				background: #47bfff;
+				color: black;
+			}
+
+
+			/*link styling dark mode*/
+			
+
+			body.dark-mode a{
+				color: white;
+				text-decoration: none;
+			}
+
+			body.dark-mode a:visited{
+				color: #7fe14c;
+			}
+
+
+			body.dark-mode a:hover{
+				background: #7fe14c;
+				color: #000000;
+			}
 
 	</style>
 
@@ -88,12 +129,12 @@
 			<div id="logo">
 				<picture class="dark-mode-logo">
 					<source class = "web-logo" media="(min-width:769px)" srcset="../Media/webLogo-dark.png"> 
-					<img class ="mobl-logo" src="../Media/moblLogo-dark1.png" alt="Project EMIT dark Logo blue"> 
+					<img class ="mobl-logo" src="../Media/moblLogo-dark2.jpeg" alt="Project EMIT dark Logo blue"> 
 				</picture>
 
 				<picture class="light-mode-logo">
 					<source class = "web-logo" media="(min-width:796px)" srcset="../Media/webLogo-light.png">
-					<img class ="mobl-logo" src="../Media/moblLogo-light3.png" alt="Project EMIT light Logo pink">
+					<img class ="mobl-logo" src="../Media/moblLogo-light1.jpeg" alt="Project EMIT light Logo pink">
 				</picture>
 			</div>
 			
@@ -107,16 +148,17 @@
 		</div>
 
 		<div id="nav-bar">
-			<div class="nav1"><a href="">about</a></div>
-			<div class="nav"><a href="">content</a></div>
-			<div class="nav"><a href="">esearch</a></div>
-			<div class="nav"><a href="">get involved</a></div>
+			<div class="nav1"><a href="../index.html#sect-3">about</a></div>
+			<div class="nav"><a href= "./content.html">content</a></div>
+			<div class="nav"><a href="./research.html">research</a></div>
+			<div class="nav"><a>get involved</a></div>
 		</div>
 
 		<div id="sect-vid" class="media-box">
-			<video></video>
+			<video autoplay loop muted playsinline>
+  				<source src="../Media/research-clip.mp4" type="video/mp4">	
+			</video>
 		</div>
-
 
 		<div id="sect-1" class="text-box">
 			<h1>Research</h1>
@@ -124,13 +166,15 @@
 			<p id="subtitle"> How is education depicted in television and what does it mean for us? We surveyed 120+ hours of popular television across 70 years to find out. </p>
 		</div>
 
+		
+
 		<div id="sect-2" class ="interactive-box">
 			<div id="intro-box" class="text-box">
 				<h2>At a Glance</h2>
 				<ul>
 					<li><b>Minority Representation has gone up.</b> Across gender, ethnicity, and class, we are seeing more representation in TV classrooms among both students and teachers.</li>
 					<li><b>Education quality has become more important.</b> It's no longer about simply getting an education but what kind, and the quality of education students recieve is being widely discussed.</li>
-					<li><b>Institutions have become the problem.</b>Early depictions of schools were neutral, but modern depictions are clear and consistent that internal politics are the causes of key issues relevant to everday students.</li>
+					<li><b>Institutions have become the problem.</b> Early depictions of schools were neutral, but modern depictions are clear and consistent that internal politics are the causes of key issues relevant to everday students.</li>
 				</ul>
 			</div>
 			<div id="race-box">
@@ -191,7 +235,7 @@
 		</div>
 
 		<div id="sect-3" class="interactive-box">
-			<div>
+			<div class="text-box2">
 				<h2>Timeline</h2>
 				<p>Scroll to explore education in media through the decades.</p>
 			</div>
@@ -348,7 +392,12 @@
 		</div>
 
 		
-			
+		<footer>
+			<div>
+				<hr>
+				<p>Designed by Madison Hall. Video from Rooster, AppleTV.</p>
+			</div>
+		</footer>	
 
 
 

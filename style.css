@@ -10,7 +10,7 @@
 	grid-column-start:1; grid-column-end: 4;
 	grid-row-start: 1;grid-row-end:2;
 
-	padding: 2em 1em;
+	padding: 0.5em;
 	/*border:solid red;*/
 }
 	#logo{
@@ -32,7 +32,7 @@
 	grid-row-start: 2;grid-row-end:3;
 
 	/*border:solid red;*/
-	padding: 2em 1em;
+	padding: 1em;
 }
 
 	.nav{
@@ -40,7 +40,7 @@
 	}
 
 	@media(min-width:769px){
-		#nav-bar{flex-direction:row;}
+		#nav-bar{flex-direction:row; font-size: 125%}
 		.nav{padding-top: 0em;}
 	}
 
@@ -48,8 +48,10 @@
 .text-box{
 	grid-column-start: 2; grid-column-end: 3;
 	
-	padding: 2em 6em;
-	margin: 4em 0em;
+	/*border:solid red;*/
+
+	padding: 2em 4em;
+	margin: 1em 0em 2em;
 }
 
 #sect-1{
@@ -59,11 +61,13 @@
 /*layout for media boxes (full screen)*/
 .media-box{
 	grid-column-start:1; grid-column-end: 4;
-	
-	object-fit: fill;
-	margin: 2em;
 
 	border:solid red;
+	
+	object-fit: fill;
+	margin: 0em 2em 1em;
+
+	/*border:solid red;*/
 
 }
 
@@ -111,47 +115,17 @@ body.light-mode .dark-mode-logo{
 @media(min-width:769px){
 	.text-box{font-size: 150%}
 	.text-box{font-size: 150%}
+	.media-box{margin: 0em 4em 2em 4em;}
 }
 
 
 /*logo sizing*/
 .mobl-logo{
-	width: 300px;
-	height: 160px;
+	width: 250px;
+	height: auto;
 }
 
 
-/*link styling light mode*/
-body.light-mode a{
-	color: #BF446D;
-}
-
-body.light-mode a:visited{
-	color: #BF446D;
-	text-decoration: none;
-}
-
-body.light-mode a:hover {
-	background: #ff5a91;
-	color: black;
-}
-
-
-/*link styling dark mode*/
-body.dark-mode a{
-	color: #47BFFF;
-}
-
-body.dark-mode a:visited{
-	color: #47BFFF;
-	text-decoration: none;
-}
-
-
-body.dark-mode a:hover{
-	background: #47BFFF;
-	color: #000000;
-}
 
 
 
@@ -174,3 +148,12 @@ body.dark-mode a:hover{
 				z-index: 1;
 				
 			}
+/*footer*/
+footer{
+	grid-column-start:1; grid-column-end: 4;
+	justify-items: center;
+	font-style: italic;
+}
+
+
+

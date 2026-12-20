@@ -15,6 +15,7 @@
 		.nav-bttn{
 			display: flex;
 			flex-direction: column;
+			margin-bottom: 1em;
 		}
 
 		@media(min-width:769px){
@@ -22,8 +23,6 @@
 			#research-push{	float:right;}
 			.nav-bttn{width: 49%;}
 		}
-	
-
 
 	/*layout for content interactions, thumbnails*/
 		.filter-bttns{
@@ -39,22 +38,17 @@
 			padding: 1em;
 		}
 
-		.abt-box{
-			
-			float: right;
-
-			display: flex;
-			flex-direction: column;
-
-			margin-top: 1em;
-			border: dashed yellow;
+		#results-box{
+			margin-bottom: 6em;
 		}
 
-			.title-line h4{ float: left;}
+			.title-line {display: flex; flex-direction: row;}
 
-			.title-line img{ float: right;}
-
-			.thumbnail{ width:40%;}
+			.thumbnail{ 
+				width:100%; height: 100%; 
+				display: block;
+				border: 0;
+				object-fit: cover; }
 	
 	/*desktop display for content boxes*/
 		@media (min-width: 769px) {
@@ -62,6 +56,7 @@
 				display: flex;
 				padding-bottom: 1em;
 				justify-content: space-evenly;
+				font-size: 125%;
 			}
 
 			.content-box{
@@ -70,29 +65,34 @@
 			}
 			.thumbnail{
 				width:40%;
+				flex-shrink: 0;
 			}
 			.abt-box{
 				width: 55%;
-				margin-top: 0em;
+				margin-left: 2em;
+				font-size: 125%;
+			}
+
+			.text-box2{
+				font-size: 125%;
 			}
 		}	
 
 	/*coloring for content boxes by type*/
-		.podcast{
-			background-color: #ffd966;
-		}
+		body.light-mode .podcast{background-color: #ffd966;}
+		body.dark-mode .podcast{border: #ffd966 solid;}
 
-		.v-essay{
-			background-color: #47bfff;
-		}
 
-		.interview{
-			background-color: #7fe14c;
-		}
+		body.light-mode .v-essay{background-color: #47bfff;}
+		body.dark-mode .v-essay{border: #47bfff solid;}
 
-		.reaction{
-			background-color: #ff5a91;
-		}
+		
+		body.light-mode .interview{background-color: #7fe14c;}
+		body.dark-mode .interview{border: #7fe14c solid;}
+
+		
+		body.light-mode .reaction{background-color: #ff5a91;}
+		body.dark-mode .reaction{border: #ff5a91 solid;}
 
 	/*color for nav boxes*/
 			/*body.light-mode  #content-push{
@@ -113,6 +113,14 @@
 				border: solid #ffd966;
 				background-color: transparent;
 			}
+
+				#about-EMIT-bttn{
+					text-align: center;
+				}
+
+				#view-research-bttn{
+					text-align: center;
+				}
 
 	/*button styling*/
 			body.light-mode #view-research-bttn{
@@ -150,8 +158,7 @@
 					padding: 3em;
 				}
 
-	/*content boxes*/
-	/* Class used by JS to hide non-matching items */
+	/* Class used by JS to hide non-matching content boxes */
 		.hidden {
 		  display: none;
 		}
@@ -171,9 +178,7 @@
 				color: #32591E;
 			}
 
-			/*link styling dark mode*/
-			
-
+	/*link styling dark mode*/
 			body.dark-mode a{
 				color: white;
 				text-decoration: none;
@@ -239,7 +244,7 @@
 
 		<div id="sect-2" class="interactive-box">
 
-			<div class="text">
+			<div class="text-box2">
 				<h2>Original Content</h2>
 				<p>Explore our original content, from reaction videos, to video essays, podcasts, and expert interviews. Filter using the dropdown menus below.</p>
 			</div>
@@ -256,7 +261,7 @@
 					</select>
 				</div>
 				<div id="theme-filter" class= "filter-bttns">
-					<label for="theme">Theme</label>
+					<label for="theme">Theme:</label>
 					<select id="theme" name="theme">
 						<option value="all">All</option>
 						<option value="HEI">Higher Education</option>
@@ -273,16 +278,17 @@
 
 				<div class="content-box HEI podcast">
 					<div class="thumbnail">
-						<img srcset="" alt="thumbnail">
+						<iframe src="../Media/interview-sample.mp4" title=" Sample Podcast Content" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" lodaing=lazy allowfullscreen>	
+						</iframe>
 					</div>
 
 					<div class="abt-box">
 						<div class="title-line">
-							<h4>TITLE 2</h4>
-							<img class="format-icon" width="15" height="15" src="../media/mic.svg" alt="color mode button">
+							<h4>HEI Podcast
+							<img class="format-icon" width="20" height="20" src="../media/mic.svg" alt="color mode button"></h4>
 						</div>
 						<div>
-						<p>Logline, insert a description</p>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus condimentum sit amet neque ac commodo. In eleifend feugiat egestas.</p>
 						</div>
 					</div>
 					
@@ -290,33 +296,36 @@
 
 				<div class="content-box policy podcast">
 					<div class="thumbnail">
-						<img srcset="" alt="thumbnail">
+						<iframe src="../Media/interview-sample.mp4" title=" Sample Podcast Content" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" lodaing=lazy allowfullscreen></iframe>
 					</div>
 
 					<div class="abt-box">
 						<div class="title-line">
-							<h4>TITLE 3</h4>
-							<img class="format-icon" width="15" height="15" src="../media/mic.svg" alt="color mode button">
+							<h4>Lorem Ipsum
+								<img class="format-icon" width="20" height="20" src="../media/mic.svg" alt="color mode button">
+							</h4>
 						</div>
 						<div>
-						<p>Logline, insert a description</p>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus condimentum sit amet neque ac commodo. In eleifend feugiat egestas.</p>
 						</div>
 					</div>
 				</div>
 
 				<div class="content-box action v-essay">
 					<div class="thumbnail">
-						<img srcset="" alt="thumbnail">
+						<iframe src="../Media/action-sample.mp4" title=" Sample Podcast Content" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" lodaing=lazy allowfullscreen>	
+						</iframe>
 					</div>
 
 					<div class="abt-box">
 						<div class="title-line">
-							<h4>TITLE 4</h4>
-							<img class="format-icon" width="20" height="20" src="../media/video.svg" alt="color mode button">
+							<h4>Community Action Video Essay
+								<img class="format-icon" width="20" height="20" src="../media/video.svg" alt="color mode button">
+							</h4>
 						</div>
 
 						<div>
-						<p>Logline, insert a description</p>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus condimentum sit amet neque ac commodo. In eleifend feugiat egestas.</p>
 						</div>
 
 					</div>
@@ -324,17 +333,18 @@
 
 				<div class="content-box teacher interview">
 					<div class="thumbnail">
-						<img srcset="" alt="thumbnail">
+						<iframe src="../Media/interview-sample.mp4" title=" Sample Podcast Content" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" lodaing=lazy allowfullscreen></iframe>
 					</div>
 
 					<div class="abt-box">
 						<div class="title-line">
-							<h4>TITLE 5</h4>
-							<img class="format-icon" width="20" height="20" src="../media/person.svg" alt="color mode button">
+							<h4>Teacher Intervew
+								<img class="format-icon" width="20" height="20" src="../media/person.svg" alt="color mode button">
+							</h4>
 						</div>
 						
 						<div>
-						<p>Logline, insert a description</p>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus condimentum sit amet neque ac commodo. In eleifend feugiat egestas.</p>
 						</div>
 
 					</div>
@@ -342,18 +352,19 @@
 
 				<div class="content-box action interview">
 					<div class="thumbnail">
-						<img srcset="" alt="thumbnail">
+						<iframe src="../Media/action-sample.mp4" title=" Sample Podcast Content" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" lodaing=lazy allowfullscreen></iframe>
 					</div>
 
 					<div class="abt-box">
 						<div class="title-line">
-							<h4>TITLE 6</h4>
-							<img class="format-icon" width="20" height="20" src="../media/person.svg" alt="color mode button">
+							<h4>Community Action Interview
+								<img class="format-icon" width="20" height="20" src="../media/person.svg" alt="color mode button">
+							</h4>
 						</div>
 						
 
 						<div>
-						<p>Logline, insert a description</p>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus condimentum sit amet neque ac commodo. In eleifend feugiat egestas.</p>
 						</div>
 
 					</div>
@@ -361,18 +372,18 @@
 
 				<div class="content-box policy reaction">
 					<div class="thumbnail">
-						<img srcset="" alt="thumbnail">
+						<iframe src="../Media/interview-sample.mp4" title=" Sample Podcast Content" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" lodaing=lazy allowfullscreen></iframe>
 					</div>
 
 					<div class="abt-box">
 						<div class="title-line">
-							<h4>TITLE 6</h4>
-							<img class="format-icon" width="20" height="20" src="../media/eye.svg" alt="color mode button">
+							<h4>Policy Reaction Video
+								<img class="format-icon" width="20" height="20" src="../media/eye.svg" alt="color mode button">
+							</h4>
 						</div>
-						
 
 						<div>
-						<p>Logline, insert a description</p>
+						<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus condimentum sit amet neque ac commodo. In eleifend feugiat egestas.</p>
 						</div>
 
 					</div>
@@ -384,11 +395,11 @@
 		<div id="sect-3" class="media-box">
 			<div id="about-push" class= "nav-bttn">
 				<img class="stock-img" srcset="../Media/about-640.jpg 480w, ../media/about-1920.jpg 960x" alt="about img">
-				<button id="about-EMIT-bttn" class="about-EMIT-bttn">About EMIT</button>
+				<a href="../index.html#sect-3" id="about-EMIT-bttn">About EMIT</a>
 			</div>
 			<div id="research-push" class= "nav-bttn">
 				<img class="stock-img" srcset="../Media/research-640x427.jpg 480w, ../media/research-1920x1280.jpg 960x" alt="research img">
-				<button id="view-research-bttn">View the Research</button>
+				<a href="./research.html" id="view-research-bttn">View the Research</a>
 			</div>
 		</div>
 

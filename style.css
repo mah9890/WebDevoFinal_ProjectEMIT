@@ -62,7 +62,7 @@
 .media-box{
 	grid-column-start:1; grid-column-end: 4;
 
-	border:solid red;
+	/*border:solid red;*/
 	
 	object-fit: fill;
 	margin: 0em 2em 1em;
